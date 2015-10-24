@@ -19,10 +19,10 @@ The project can be broken down into three interconnected components where we ske
 
 ### Getting Started (First 30-90 Days) ###
 
-- **Set up OpenLorenz ([Instructions](Conduit))**
+- **Set up OpenLorenz ([Instructions](OpenLorenz))**
   - Security Tasks: bootstrap certificates, investigate compatible authentication strategies (start with plain text passwords)
   - Front End Tasks: create a few example Lorenz portlets, modify the OpenLorenz front end so that it can display Conduit's application data
-- **Set up Conduit ([Instructions](OpenLorenz))**
+- **Set up Conduit ([Instructions](Conduit))**
   - Application Tasks: create an example application that uses Conduit to communicate with OpenLorenz
 
 
