@@ -5,7 +5,7 @@
 - Set up [Conduit](Conduit) on each team member's local machine.
 - Determine which section(s) of the project each individual team member will work on.
 
-## Agenda for 11/6 - 11/20 ##
+## Agenda for 11/6 - 11/27 ##
 
 - Determine which section(s) of the project each individual team member will work on.
 - **Security Agenda**
@@ -22,6 +22,6 @@
   - Modify the OpenLorenz front end so that it can locate and request saved application data (work with application developers).
   - Modify the example portlet to display the incoming application data.
 
-## Agenda for 11/20 - 12/4 ##
+## Agenda for 11/27 - 12/11 ##
 
 - Coming Soon!
