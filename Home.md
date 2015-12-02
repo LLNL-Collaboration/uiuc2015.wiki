@@ -25,7 +25,9 @@ The project can be broken down into three interconnected components where we ske
 - **Set up Conduit ([Instructions](Conduit))**
   - Application Tasks: create an example application that uses Conduit to communicate with OpenLorenz
   - Use a VM or AWS instance for the conduit application in order to mock-up having three components in the system: user laptop for client, a VM for OpenLorenz, and a separate VM for a conduit enabled application.
-  - use Munge authentication to go from a separate VM running a Conduit app to the OpenLorenz instance.
+  - Ideas to explore: 
+     - use Munge authentication to go from a separate VM running a Conduit app to the OpenLorenz instance.
+     - try getting suexec working in Apache
 
 
 
