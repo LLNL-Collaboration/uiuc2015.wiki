@@ -5,6 +5,8 @@ In this project we will explore technologies and prototype solutions that allow 
 - A brokering service built into Lorenz (LLNL's web-based HPC dashboard) that enables users to choose amongst data sources
 - Front-end services in Lorenz for visualizing the list of all running data servicing applications and visualizing the data streams serviced from each of these applications
 
+## The overall goal is how to enable two machines to talk with a connection restricted to a particular user. ##
+
 The core requirement here is that we must do this securely!  Accordingly, in our suggested project ideas below, we advocate starting with prototypes that lack security in order to get an intuition as to how the three pieces above should connect together, then analyze and work towards securing the infrastructure.
 
 ## Approach ##
@@ -28,6 +30,7 @@ The project can be broken down into three interconnected components where we ske
   - Ideas to explore: 
      - use Munge authentication to go from a separate VM running a Conduit app to the OpenLorenz instance.
      - try getting suexec working in Apache
+     - it might be that you can use TLS as a means of encryption from point to point that would be different from SSH.  It would be interesting to explore the differences and trade-offs.  Potentially this could be easier than an SSH solution.
 
 
 
