@@ -24,6 +24,9 @@ The project can be broken down into three interconnected components where we ske
   - Front End Tasks: create a few example Lorenz portlets, modify the OpenLorenz front end so that it can display Conduit's application data
 - **Set up Conduit ([Instructions](Conduit))**
   - Application Tasks: create an example application that uses Conduit to communicate with OpenLorenz
+  - Use a VM or AWS instance for the conduit application in order to mock-up having three components in the system: user laptop for client, a VM for OpenLorenz, and a separate VM for a conduit enabled application.
+  - use Munge authentication to go from a separate VM running a Conduit app to the OpenLorenz instance.
+
 
 
 ### Next Steps (Remainder of the Project) ###
