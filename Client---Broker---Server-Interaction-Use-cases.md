@@ -48,9 +48,6 @@
 * if verify fails: close https connection to client 
 * if verify passes: allow web traffic
 
-
-*Cyrus' Note: Instead of magic key for the HTTPS case, can we create public / private keys for the *client* that the https server can use to only allow that client to connect? Not commonly done, but I think TLS (https) supports this.*
-
  
 ## Broker Functionality 
 From these two cases, here are the things the broker must support:
@@ -74,3 +71,7 @@ From these two cases, here are the things the broker must support:
  * Reply: pass or fail
 
 For Lorenz, or stand alone apps to use this these request should be support via a shell command, or a python library.
+
+## Notes / Quandaries: 
+* Instead of magic key for the HTTPS case, can we create public / private keys for the *client* that the https server can use to only allow that client to connect? Not commonly done, but I think TLS (https) supports this.
+* For HTTPS case, in stead of per service certs, and we use two certs per user (one for any server and on for any client)?
