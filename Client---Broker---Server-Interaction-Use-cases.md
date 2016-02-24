@@ -61,7 +61,7 @@ From these two cases, here are the things the broker must support:
     * Reply: *port*, path to ssl cert
 
 
-* Request: give info about active service 
+* Request: give info about an active service (by name?)
  * Action: look up and give info about active service (maybe help with client ssh tunnel?)
  * Reply: *port*, magic key
 
