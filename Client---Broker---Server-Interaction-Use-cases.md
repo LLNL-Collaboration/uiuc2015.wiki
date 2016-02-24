@@ -59,7 +59,6 @@ From these two cases, here are the things the broker must support:
  * SSH Case: 
   * Action: establish ssh tunneling for *port*, generate magic key
   * Reply: *port*
-
  * HTTPS Case:
   * Action: generate port,generate magic key, create ssl cert, (future: register ssl cert with trusted ca)
   * Reply: *port*, path to ssl cert
@@ -74,4 +73,4 @@ From these two cases, here are the things the broker must support:
  * Action: check magic key against know key 
  * Reply: pass or fail
 
-
+For Lorenz, or stand alone apps to use this these request should be support via a shell command, or a python library.
