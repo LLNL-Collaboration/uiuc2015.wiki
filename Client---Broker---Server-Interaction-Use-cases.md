@@ -22,9 +22,8 @@
 
 **server** --> **broker**: verify magic key
 
-  *if verify fails: close socket connection to client 
-
-  *if verify passes: start general communication over socket.
+* if verify fails: close socket connection to client 
+* if verify passes: start general communication over socket.
  
 
 
