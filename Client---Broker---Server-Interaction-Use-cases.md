@@ -62,7 +62,7 @@ From these two cases, here are the things the broker must support:
 
 
 * Request: give info about active service 
- * Action: establish ssh tunneling for *port*, generate magic key
+ * Action: look up and give info about active service (maybe help with client ssh tunnel?)
  * Reply: *port*, magic key
 
 
