@@ -60,8 +60,8 @@ From these two cases, here are the things the broker must support:
   * Action: establish ssh tunneling for *port*, generate magic key
   * Reply: *port*
 
-** HTTPS Case:
-*** Action: generate port,generate magic key, create ssl cert, (future: register ssl cert with trusted ca)
-*** Reply: *port*, path to ssl cert
-  
+ * HTTPS Case:
+  * Action: generate port,generate magic key, create ssl cert, (future: register ssl cert with trusted ca)
+  * Reply: *port*, path to ssl cert
+
 
