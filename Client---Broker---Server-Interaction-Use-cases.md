@@ -28,8 +28,6 @@
 
 ## Using Broker to help establish a trusted HTTPS connection between a client and server
 
-## Using Broker to help establish an SSH tunnel a general TCP/IP socket server.
-
 **server** --> **broker**: register service and request *port*
 
 **broker**: generate port,generate magic key, create ssl cert, (future: register ssl cert with trusted ca)
