@@ -73,5 +73,6 @@ From these two cases, here are the things the broker must support:
 For Lorenz, or stand alone apps to use this these request should be support via a shell command, or a python library.
 
 ## Notes / Quandaries: 
-* Instead of magic key for the HTTPS case, can we create public / private keys for the *client* that the https server can use to only allow that client to connect? Not commonly done, but I think TLS (https) supports this.
-* For HTTPS case, instead of per service certs, and we use two certs per user (one for any server and on for any client)?
+* **N:** In the above cases, the key exchange always happens via an already approved trusted channel (ssh, or lorenz)
+* **Q:**Instead of magic key for the HTTPS case, can we create public / private keys for the *client* that the https server can use to only allow that client to connect? Not commonly done, but I think TLS (https) supports this.
+* **Q:** For HTTPS case, instead of per service certs, and we use two certs per user (one for any server and on for any client)?
