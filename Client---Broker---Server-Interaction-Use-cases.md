@@ -56,9 +56,9 @@
 From these two cases, here are the things the broker must support:
 
 * Request: register service and request *port*
-** SSH Case: 
-*** Action: establish ssh tunneling for *port*, generate magic key
-*** Reply: *port*
+ * SSH Case: 
+  * Action: establish ssh tunneling for *port*, generate magic key
+  * Reply: *port*
 
 ** HTTPS Case:
 *** Action: generate port,generate magic key, create ssl cert, (future: register ssl cert with trusted ca)
