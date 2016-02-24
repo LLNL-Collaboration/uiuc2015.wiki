@@ -1,6 +1,7 @@
 ## Using Broker to help establish an SSH tunnel a general TCP/IP socket server.
 
 **client**: ssh to host
+
 **client(via ssh)**: start **server** on host
 
 **server** --> **broker**: register service and request port
@@ -19,8 +20,9 @@
 
 **server** --> **broker**: verify magic key
 
-if verify fails, close socket connection to client 
-if verify pass, start other data exchange
+  if verify fails, close socket connection to client 
+
+  if verify passes, start other data exchange
 
 
 
