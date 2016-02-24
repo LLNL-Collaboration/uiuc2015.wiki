@@ -49,7 +49,18 @@
 * if verify passes: allow web traffic
 
 
-### Q: Instead of magic key for the HTTPS case, can we use a public / private keys for the *client* to create an https server that will only allow the client to connect? Not commonly done, but I think TLS (https) supports this. 
+### Q: Instead of magic key for the HTTPS case, can we create public / private keys for the *client* that the https server can use to only allow that client to connect? Not commonly done, but I think TLS (https) supports this. 
 
  
+
+From these two cases, here are the things the broker must support:
+
+*Request: register service and request *port*
+ *SSH Case: 
+  *Action: establish ssh tunneling for *port*, generate magic key
+  *Reply: *port*
+ *HTTPS Case:
+  *Action: generate port,generate magic key, create ssl cert, (future: register ssl cert with trusted ca)
+  *Reply: *port*, path to ssl cert
+  
 
