@@ -49,7 +49,7 @@
 * if verify passes: allow web traffic
 
 
-### Q: Instead of magic key for the HTTPS case, can we create public / private keys for the *client* that the https server can use to only allow that client to connect? Not commonly done, but I think TLS (https) supports this. 
+*Cyrus' Note: Instead of magic key for the HTTPS case, can we create public / private keys for the *client* that the https server can use to only allow that client to connect? Not commonly done, but I think TLS (https) supports this.*
 
  
 
