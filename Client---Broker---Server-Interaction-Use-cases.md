@@ -52,7 +52,7 @@
 ## Broker Functionality 
 From these two cases, here are the things the broker must support:
 
-* Request: register service and request *port*
+* Request: register service (by name) and request *port*
  * SSH Case: 
     * Action: establish ssh tunneling for *port*, generate magic key
     * Reply: *port*
@@ -69,6 +69,10 @@ From these two cases, here are the things the broker must support:
 * Request: verify magic key 
  * Action: check magic key against know key 
  * Reply: pass or fail
+
+* Request: list open services
+ * Action: query active registrations  
+ * Reply: list of registered services
 
 For Lorenz, or stand alone apps to use this these request should be support via a shell command, or a python library.
 
