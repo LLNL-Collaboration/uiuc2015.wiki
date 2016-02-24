@@ -65,3 +65,13 @@ From these two cases, here are the things the broker must support:
   * Reply: *port*, path to ssl cert
 
 
+* Request: give info about active service 
+ * Action: establish ssh tunneling for *port*, generate magic key
+ * Reply: *port*, magic key
+
+
+* Request: verify magic key 
+ * Action: check magic key against know key 
+ * Reply: pass or fail
+
+
