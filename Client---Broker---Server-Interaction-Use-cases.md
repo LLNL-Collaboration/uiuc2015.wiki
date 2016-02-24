@@ -4,11 +4,13 @@
 
 **client(via ssh)**: start **server** on host
 
-**server** --> **broker**: register service and request port
+**server** --> **broker**: register service and request *port*
 
-**broker**: generate port, establish ssh tunneling for port, generate magic key
+**broker**: generate port, establish ssh tunneling for *port*, generate magic key
 
-**broker** --> **server**: return port
+**broker** --> **server**: return *port*
+
+**server**: open socket server on *port*
 
 **client(via ssh)** --> **broker** : request port #, magic key
 
